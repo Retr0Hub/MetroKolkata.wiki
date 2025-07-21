@@ -8,12 +8,7 @@
 
 - **[🏠 Home](Home)** - You are here!
 - **[🚀 Getting Started](Getting-Started)** - Setup and installation guide
-- **[🏗️ Architecture](Architecture)** - App architecture and design patterns
 - **[🔧 API Configuration](API-Configuration)** - Setting up Google Maps and Firebase
-- **[📱 Features](Features)** - Detailed feature overview
-- **[🤝 Contributing](Contributing)** - How to contribute to the project
-- **[🐛 Troubleshooting](Troubleshooting)** - Common issues and solutions
-- **[📚 Code Examples](Code-Examples)** - Implementation examples and snippets
 
 ## 📱 Live Demo
 
